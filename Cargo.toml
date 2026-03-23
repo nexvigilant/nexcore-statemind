@@ -1,0 +1,17 @@
+
+[package]
+name = "nexcore-statemind"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["NexVigilant Team <team@nexvigilant.com>"]
+license = "LicenseRef-Proprietary"
+description = "DNA chemistry analysis pipeline: nucleotide encoding, FFT spectral analysis, nearest-neighbor thermodynamics, 3D projection, resonance mapping, mutation stability, k-means clustering, and Theory of Vigilance safety margin computation."
+
+[dependencies]
+nexcore-lex-primitiva = { version = "0.1.0", path = "../nexcore-lex-primitiva", registry = "nexcore" }
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = { version = "1.0.120" }
+
+[lints]
+workspace = true
